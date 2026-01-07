@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheese Comparison App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧀 Cheese Comparison App</h1>
+            <p>Compare your favorite cheeses side by side</p>
+        </header>
+
+        <section class="cheese-selector">
+            <h2>Select Cheeses to Compare</h2>
+            <div class="cheese-grid" id="cheeseGrid"></div>
+        </section>
+
+        <section class="comparison-section">
+            <h2>Comparison</h2>
+            <div class="comparison-container" id="comparisonContainer">
+                <div class="empty-state">
+                    <p>Select up to 3 cheeses above to compare them</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="clear-section">
+            <button id="clearBtn" class="clear-btn">Clear Selection</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
