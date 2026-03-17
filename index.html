@@ -3,34 +3,172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cheese Comparison App</title>
+    <title>The Wonderful World of Cows</title>
     <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>🧀 Cheese Comparison App</h1>
-            <p>Compare your favorite cheeses side by side</p>
-        </header>
+    <div class="parallax-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">The Wonderful World of Cows</h1>
+            <p class="hero-subtitle">Gentle giants that have shaped civilization for over 10,000 years</p>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </div>
 
-        <section class="cheese-selector">
-            <h2>Select Cheeses to Compare</h2>
-            <div class="cheese-grid" id="cheeseGrid"></div>
+    <main class="container">
+        <section class="intro-section fade-in">
+            <div class="intro-text">
+                <h2>More Than Meets the Eye</h2>
+                <p>Cows are remarkable creatures with rich emotional lives, complex social structures, and an extraordinary impact on human history. From the ancient auroch to today's beloved dairy and beef breeds, these gentle bovines have been our companions, providers, and even objects of reverence across cultures worldwide.</p>
+            </div>
+            <div class="fun-fact-banner">
+                <div class="fact-icon">&#x1F4A1;</div>
+                <p>Cows have nearly 360-degree panoramic vision and can see colors, though they perceive red as a shade of gray!</p>
+            </div>
         </section>
 
-        <section class="comparison-section">
-            <h2>Comparison</h2>
-            <div class="comparison-container" id="comparisonContainer">
-                <div class="empty-state">
-                    <p>Select up to 3 cheeses above to compare them</p>
+        <section class="breeds-section fade-in">
+            <h2 class="section-title">Popular Breeds</h2>
+            <p class="section-subtitle">Each breed has unique characteristics that make them special</p>
+            <div class="breeds-grid" id="breedsGrid"></div>
+        </section>
+
+        <section class="stats-section fade-in">
+            <h2 class="section-title">Cows by the Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="1000000000">1B+</div>
+                    <div class="stat-label">Cows on Earth</div>
+                    <div class="stat-detail">Making them one of the most abundant large mammals</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">40L</div>
+                    <div class="stat-label">Milk Per Day</div>
+                    <div class="stat-detail">A high-producing dairy cow's average daily output</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">25yr</div>
+                    <div class="stat-label">Natural Lifespan</div>
+                    <div class="stat-detail">Cows can live up to 25 years in ideal conditions</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">8hr</div>
+                    <div class="stat-label">Chewing Per Day</div>
+                    <div class="stat-detail">Cows spend about 8 hours a day chewing their cud</div>
                 </div>
             </div>
         </section>
 
-        <section class="clear-section">
-            <button id="clearBtn" class="clear-btn">Clear Selection</button>
+        <section class="anatomy-section fade-in">
+            <h2 class="section-title">Fascinating Anatomy</h2>
+            <div class="anatomy-grid">
+                <div class="anatomy-card">
+                    <div class="anatomy-icon">&#x1F9E0;</div>
+                    <h3>Four-Chambered Stomach</h3>
+                    <p>The rumen, reticulum, omasum, and abomasum work together to digest tough plant fibers through a complex fermentation process.</p>
+                </div>
+                <div class="anatomy-card">
+                    <div class="anatomy-icon">&#x1F441;</div>
+                    <h3>Panoramic Vision</h3>
+                    <p>With eyes on the sides of their heads, cows can see nearly 360 degrees without moving, helping them spot predators from any direction.</p>
+                </div>
+                <div class="anatomy-card">
+                    <div class="anatomy-icon">&#x1F443;</div>
+                    <h3>Super Smellers</h3>
+                    <p>Cows can detect scents up to 6 miles away and use their keen sense of smell to find food, recognize herd members, and sense danger.</p>
+                </div>
+                <div class="anatomy-card">
+                    <div class="anatomy-icon">&#x2764;</div>
+                    <h3>Emotional Beings</h3>
+                    <p>Research shows cows form deep friendships, hold grudges, feel excitement when solving problems, and even mourn the loss of companions.</p>
+                </div>
+            </div>
         </section>
-    </div>
+
+        <section class="timeline-section fade-in">
+            <h2 class="section-title">Cows Through History</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>~8,000 BCE</h3>
+                        <p>Cattle were first domesticated from wild aurochs in the Fertile Crescent, marking one of the most significant events in human civilization.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>~3,000 BCE</h3>
+                        <p>Ancient Egyptians revered cattle, with the goddess Hathor depicted as a cow. Cattle became symbols of wealth and divine power.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>~1,500 CE</h3>
+                        <p>European colonizers brought cattle to the Americas, fundamentally changing landscapes, economies, and diets across two continents.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>1800s</h3>
+                        <p>The era of cattle drives and cowboys in the American West. Millions of cattle were driven along trails like the Chisholm Trail.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Today</h3>
+                        <p>Over 1 billion cattle worldwide, with growing focus on sustainable practices, animal welfare, and the cultural importance of cattle in many societies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section fade-in">
+            <h2 class="section-title">Did You Know?</h2>
+            <div class="facts-carousel" id="factsCarousel">
+                <div class="fact-card active">
+                    <div class="fact-number">01</div>
+                    <p>Cows have best friends and become stressed when separated from them.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">02</div>
+                    <p>A cow's heart beats between 60 and 70 times per minute.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">03</div>
+                    <p>Cows can walk upstairs but not downstairs because their knees don't bend the right way.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">04</div>
+                    <p>The average cow drinks about 100 liters (26 gallons) of water per day.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">05</div>
+                    <p>Cows have an excellent sense of time and can become stressed if their milking schedule changes.</p>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn" id="prevBtn">&#8592;</button>
+                <div class="carousel-dots" id="carouselDots"></div>
+                <button class="carousel-btn" id="nextBtn">&#8594;</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer fade-in">
+        <div class="footer-content">
+            <p class="footer-text">Made with love for our bovine friends</p>
+            <div class="footer-cow">&#x1F404;</div>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>
